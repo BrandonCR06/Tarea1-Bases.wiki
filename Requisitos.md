@@ -15,9 +15,6 @@ Se creará un nuevo rol para administrar la API.
 - ALTER ROLE me CREATEDB;
 
 Una ves introducido estos comandos vamos a poder la base de datos para la API.
-- \q
-- psql -d postgres -U me
-- CREATE DATABASE api;
 
 
 
