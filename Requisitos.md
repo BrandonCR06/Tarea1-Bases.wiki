@@ -1,6 +1,6 @@
 ### Requisitos
 
-##Instalación de PostgreSQL
+## Instalación de PostgreSQL
 
 Se ejecutaron los siguientes comandos en la terminal.
 Para la instalacion:
