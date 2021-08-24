@@ -14,8 +14,29 @@ Se creará un nuevo rol para administrar la API.
 - CREATE ROLE me WITH LOGIN PASSWORD 'password';
 - ALTER ROLE me CREATEDB;
 
-Una ves introducido estos comandos vamos a poder la base de datos para la API.
 
+## Creación de la base de datos
+Una ves introducido estos comandos vamos a poder la base de datos para la API.
+- \q
+- psql -d postgres -U me
+- CREATE DATABASE api;
+- \c api
+
+Una vez conectados, se crearan las tablas.
+
+api=>
+CREATE TABLE Empleados(
+  IdEmpleado SERIAL PRIMARY KEY,
+  IdOcupacion VARCHAR(30),
+  Nombre VARCHAR(30),
+  Apellido VARCHAR(30)
+);
+
+api=>
+CREATE TABLE Ocupaciones(
+  IdOcupacion SERIAL PRIMARY KEY,
+  Puesto VARCHAR(30)
+);
 
 
 
