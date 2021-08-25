@@ -76,7 +76,7 @@ Tener la misma configuración a la base de datos que se desea acceder.*
 
 ![](https://i.imgur.com/PH6cyBc.png)
 
-Luego en incluimos las funciones en un modulo para ser exportadas.
+Luego incluimos las funciones en un modulo para ser exportadas.
 
 ![](https://i.imgur.com/mV77wRJ.png)
 
