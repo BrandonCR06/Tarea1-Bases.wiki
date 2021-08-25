@@ -19,11 +19,10 @@ Se creará un nuevo rol para administrar la API.
 Una ves introducido estos comandos vamos a poder la base de datos para la API.
 - \q
 - psql -d postgres -U me
-- CREATE DATABASE api;
 - \c api
 
 Una vez conectados, ejecutaremos el script de la base de datos que se implementó.
--> Ver archivo script en el repositorio.
+-> **Ver archivo script en el repositorio.**
 
 
 
