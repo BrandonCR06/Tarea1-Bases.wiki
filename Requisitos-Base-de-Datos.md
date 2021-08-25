@@ -22,21 +22,10 @@ Una ves introducido estos comandos vamos a poder la base de datos para la API.
 - CREATE DATABASE api;
 - \c api
 
-Una vez conectados, se crearan las tablas.
+Una vez conectados, ejecutaremos el script de la base de datos que se implementó.
+-> Ver archivo script en el repositorio.
 
-api=>
-CREATE TABLE Empleados(
-  IdEmpleado SERIAL PRIMARY KEY,
-  IdOcupacion VARCHAR(30),
-  Nombre VARCHAR(30),
-  Apellido VARCHAR(30)
-);
 
-api=>
-CREATE TABLE Ocupaciones(
-  IdOcupacion SERIAL PRIMARY KEY,
-  Puesto VARCHAR(30)
-);
 
 
 
