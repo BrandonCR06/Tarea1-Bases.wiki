@@ -1,1 +1,1 @@
-Welcome to the Tarea1-Bases wiki!
+A la derecha se encuentra la documentación 
